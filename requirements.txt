@@ -1,0 +1,16 @@
+langgraph>=0.2
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.2
+langchain-mcp-adapters>=0.1
+langgraph-checkpoint-sqlite
+mcp>=1.0
+pydantic>=2.0
+pytest>=8.0
+crewai>=0.80
+langsmith>=0.1
+google-adk>=1.0
+litellm>=1.0
+deepteam>=0.1
+deepeval>=2.0
+sentry-sdk<3
